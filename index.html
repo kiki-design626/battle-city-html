@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>坦克大战 Battle City</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1 class="title">坦克大战 · Battle City</h1>
+    <div class="stage">
+      <canvas id="game" width="720" height="520"></canvas>
+      <div id="overlay" class="overlay">
+        <div id="overlayCard" class="card">
+          <h2 id="overlayTitle">坦克大战</h2>
+          <p id="overlayText">
+            方向键 / WASD 移动 &nbsp;·&nbsp; 空格 射击 &nbsp;·&nbsp; P 暂停
+          </p>
+          <button id="startBtn" class="btn">开始游戏 Start</button>
+        </div>
+      </div>
+    </div>
+    <p class="hint">
+      Controls: <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move
+      &nbsp;·&nbsp; <kbd>Space</kbd> shoot &nbsp;·&nbsp; <kbd>P</kbd> pause &nbsp;·&nbsp; <kbd>R</kbd> restart
+    </p>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
